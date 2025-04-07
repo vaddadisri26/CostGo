@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">AppsForGood</string>
+    <string name="numpeoplequestion">How many people are in your family?</string>
+    <string name="foodbudgetquestion">What is the current weekly budget you allocate to food in USD?</string>
+    <string name="gaspergallonquestion">What is the current cost of gas per gallon at the gas station you go to most often?</string>
+    <string name="carmpgquestion">What mileage does your car get per gallon?</string>
+    <string name="frequencygroceryvisitsquestion">How many times do you go to your current grocery store in an average month?</string>
+    <string name="nummealsq">On average, how many meals (that are made at home) does any one person in your family eat per day? Count snacks as being 0.25 meals.</string>
+    <string name="submit">Submit</string>
+    <string name="blankanswer">0</string>
 </resources>
