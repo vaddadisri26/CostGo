@@ -1,6 +1,8 @@
 package com.example.appsforgood;
 
 import android.os.Bundle;
+import android.util.Log;
+import android.view.View;
 import android.widget.EditText;
 
 import androidx.activity.EdgeToEdge;
@@ -8,6 +10,13 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import com.example.appsforgood.R;
+
+import com.example.appsforgood.databinding.ActivityMainBinding;
+
+import com.google.android.material.textfield.TextInputEditText;
+
+import java.util.Objects;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -23,29 +32,29 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
-    /*
-    * DO NOT UNCOMMENT THIS CODE
-    * IT IS SUPPOSED TO PARSE USER INPUT AS INTEGERS BUT IS CURRENTLY BROKEN
 
-    EditText peopleEditText = findViewById(R.id.num_people_answer);
-    String peopleText = peopleEditText.getText().toString();
-    int numPeople = Integer.parseInt(peopleText);
-    EditText budgetEditText = findViewById(R.id.current_food_budget_answer);
-    String budgetText = peopleEditText.getText().toString();
-    int numBudget = Integer.parseInt(budgetText);
-    EditText gasCostEditText = findViewById(R.id.gas_per_gallon_answer);
-    String gasCostText = peopleEditText.getText().toString();
-    int numGasCost = Integer.parseInt(gasCostText);
-    EditText mpgEditText = findViewById(R.id.car_mpg_answer);
-    String mpgText = peopleEditText.getText().toString();
+    // DO NOT UNCOMMENT THIS CODE
+    // IT IS SUPPOSED TO PARSE USER INPUT AS INTEGERS BUT IS CURRENTLY BROKEN
 
-    int numMPG = Integer.parseInt(mpgText);
-    EditText mealsEditText = findViewById(R.id.num_meals_answer);
-    String mealsText = peopleEditText.getText().toString();
-    int numMeals = Integer.parseInt(mealsText);
-    EditText visitFrequencyEditText = findViewById(R.id.grocery_store_visits_answer);
-    String visitFrequencyText = peopleEditText.getText().toString();
-    int numVisitFrequency = Integer.parseInt(visitFrequencyText);
-     */
+public void SubmitClick(View view) {
 
+    TextInputEditText peopleEditText = findViewById(R.id.num_people_answer);
+    double numPeople = Double.parseDouble(String.valueOf(peopleEditText.getText()));
+
+    TextInputEditText budgetEditText = findViewById(R.id.current_food_budget_answer);
+    double numBudget = Double.parseDouble(String.valueOf(budgetEditText.getText()));
+
+    TextInputEditText gasCostEditText = findViewById(R.id.gas_per_gallon_answer);
+    double numGasCost = Double.parseDouble(String.valueOf(gasCostEditText.getText()));
+
+    TextInputEditText mpgEditText = findViewById(R.id.car_mpg_answer);
+    double numMPG = Double.parseDouble(String.valueOf(mpgEditText.getText()));
+
+    TextInputEditText mealsEditText = findViewById(R.id.num_meals_answer);
+    double numMeals = Double.parseDouble(String.valueOf(mealsEditText.getText()));
+
+    TextInputEditText visitFrequencyEditText = findViewById(R.id.grocery_store_visits_answer);
+    double numVisitFrequency = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
+
+    }
 }

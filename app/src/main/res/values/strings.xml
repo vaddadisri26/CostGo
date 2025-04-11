@@ -8,4 +8,5 @@
     <string name="nummealsq">On average, how many meals (that are made at home) does any one person in your family eat per day? Count snacks as being 0.25 meals.</string>
     <string name="submit">Submit</string>
     <string name="blankanswer">0</string>
+    <string name="title_activity_maps">MapsActivity</string>
 </resources>
