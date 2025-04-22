@@ -9,5 +9,10 @@
     <string name="submit">Submit</string>
     <string name="blankanswer">0</string>
     <string name="title_activity_maps">MapsActivity</string>
-    <string name="this_is_a_test">This is a test</string>
+    <string name="subjectivequestionone">On a scale from 0 to 10, 0 being no issue, how difficult is it for you to store large quantities of food at home?</string>
+    <string name="subjectivequestiontwo">On a scale from 0 to 10, 0 being no issue, how difficult will it be to switch the brand of the products you use?</string>
+    <string name="subjectivequestionthree">On a scale from 0 to 10, how difficult would the extra time needed to be spent for superstore visits be?</string>
+    <string name="subjectivequestionfour">On a scale from 0 to 10, 0 being no issues, how significant are any other issues you may experience when buying at a superstore?
+</string>
+    <string name="subjectivequestionfive">On a scale from 0 to 10, 0 being no benefits, note if you see any significant benefits in terms of any of the previous categories?</string>
 </resources>

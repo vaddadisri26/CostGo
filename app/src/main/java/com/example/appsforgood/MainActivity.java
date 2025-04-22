@@ -56,5 +56,27 @@ public void SubmitClick(View view) {
     TextInputEditText visitFrequencyEditText = findViewById(R.id.grocery_store_visits_answer);
     double numVisitFrequency = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
 
+    TextInputEditText subjectiveOneText = findViewById(R.id.subjective_1_answer);
+    double numSubjectiveOne = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
+    numSubjectiveOne = numSubjectiveOne > 10 ? 10 : (numSubjectiveOne < 0 ? 0 : numSubjectiveOne);
+
+    TextInputEditText subjectiveTwoText = findViewById(R.id.subjective_2_answer);
+    double numSubjectiveTwo = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
+    numSubjectiveTwo = numSubjectiveTwo > 10 ? 10 : (numSubjectiveTwo < 0 ? 0 : numSubjectiveTwo);
+
+    TextInputEditText subjectiveThreeText = findViewById(R.id.subjective_3_answer);
+    double numSubjectiveThree = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
+    numSubjectiveThree = numSubjectiveThree > 10 ? 10 : (numSubjectiveThree < 0 ? 0 : numSubjectiveThree);
+
+    TextInputEditText subjectiveFourText = findViewById(R.id.subjective_4_answer);
+    double numSubjectiveFour = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
+    numSubjectiveFour = numSubjectiveFour > 10 ? 10 : (numSubjectiveFour < 0 ? 0 : numSubjectiveFour);
+
+    TextInputEditText subjectiveFiveText = findViewById(R.id.subjective_5_answer);
+    double numSubjectiveFive = Double.parseDouble(String.valueOf(visitFrequencyEditText.getText()));
+    numSubjectiveFive = numSubjectiveFive > 10 ? 10 : (numSubjectiveFive < 0 ? 0 : numSubjectiveFive);
+
+    double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)+ Math.pow(numSubjectiveFive, 3))/4.0;
+
     }
 }

@@ -157,12 +157,12 @@
             </com.google.android.material.textfield.TextInputLayout>
 
        <com.google.android.material.textview.MaterialTextView
-            android:id="@+id/test_question"
+            android:id="@+id/subjective_1_question"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10pt"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/this_is_a_test"
+            android:text="@string/subjectivequestionone"
             android:textAlignment="center"
             android:textStyle="bold" />
 
@@ -171,7 +171,7 @@
             android:layout_height="wrap_content">
 
             <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/test_answer"
+                android:id="@+id/subjective_1_answer"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@color/white"
@@ -180,12 +180,12 @@
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.textview.MaterialTextView
-            android:id="@+id/test2_question"
+            android:id="@+id/subjective_2_question"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10pt"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/this_is_a_test"
+            android:text="@string/subjectivequestiontwo"
             android:textAlignment="center"
             android:textStyle="bold" />
 
@@ -194,7 +194,76 @@
             android:layout_height="wrap_content">
 
             <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/test2_answer"
+                android:id="@+id/subjective_2_answer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:inputType="numberDecimal"
+                android:text="@string/blankanswer" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/subjective_3_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10pt"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/subjectivequestionthree"
+            android:textAlignment="center"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/subjective_3_answer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:inputType="numberDecimal"
+                android:text="@string/blankanswer" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/subjective_4_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10pt"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/subjectivequestionfour"
+            android:textAlignment="center"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/subjective_4_answer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:inputType="numberDecimal"
+                android:text="@string/blankanswer" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/subjective_5_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10pt"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/subjectivequestionfive"
+            android:textAlignment="center"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/subjective_5_answer"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@color/white"
@@ -209,7 +278,6 @@
         android:layout_marginTop="20pt"
         android:onClick="SubmitClick"
         android:text="@string/submit" />
-
 
     </LinearLayout>
 
