@@ -12,8 +12,6 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import com.example.appsforgood.R;
 
-import com.example.appsforgood.databinding.ActivityMainBinding;
-
 import com.google.android.material.textfield.TextInputEditText;
 
 import java.util.Objects;

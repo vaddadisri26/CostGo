@@ -2,5 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="light_orange">#FFDD8833</color>
+    <color name="light_orange">#315a39</color>
+    <color name="my_button_color">#84a98c</color>
 </resources>

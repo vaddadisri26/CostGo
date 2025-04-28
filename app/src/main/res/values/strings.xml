@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">AppsForGood</string>
+    <string name="homescreen_button_one">Maps API</string>
+    <string name="homescreen_button_two">About You</string>
     <string name="numpeoplequestion">How many people are in your family?</string>
     <string name="foodbudgetquestion">What is the current weekly budget you allocate to food in USD?</string>
     <string name="gaspergallonquestion">What is the current cost of gas per gallon at the gas station you go to most often?</string>
