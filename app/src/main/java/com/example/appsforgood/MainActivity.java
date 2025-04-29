@@ -85,4 +85,8 @@ public void SubmitClick(View view) {
     double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)+ Math.pow(numSubjectiveFive, 3))/4.0;
 
     }
+
+    public void HomescreenClick(View view) {
+        setContentView(R.layout.activity_homescreen);
+    }
 }
