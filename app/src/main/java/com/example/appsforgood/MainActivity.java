@@ -1,5 +1,6 @@
 package com.example.appsforgood;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -87,6 +88,7 @@ public void SubmitClick(View view) {
     }
 
     public void HomescreenClick(View view) {
-        setContentView(R.layout.activity_homescreen);
+            Intent intent = new Intent(MainActivity.this, Homescreen.class);
+            startActivity(intent);
     }
 }
