@@ -42,6 +42,22 @@ public void SubmitClick(View view) {
     TextInputEditText budgetEditText = findViewById(R.id.current_food_budget_answer);
     double numBudget = Double.parseDouble(String.valueOf(budgetEditText.getText()));
 
+    // Parses user input for "Cost of Current Store" question to a double.
+    TextInputEditText storeEditText = findViewById(R.id.store_price_range_answer);
+    String store = storeEditText.getText().toString().trim();
+
+    //Parses user input for "the current distance to grocery store" question to a double.
+    TextInputEditText currentDistanceEditText = findViewById(R.id.current_grocery_distance_answer);
+    double distancecurrent = Double.parseDouble(String.valueOf(currentDistanceEditText.getText()));
+
+    //Parses user input for "the projected distance to the superstore" question to a double.
+    TextInputEditText distancetosuperstoreEditText = findViewById(R.id.distance_to_superstore_answer);
+    double distancetosuperstore = Double.parseDouble(String.valueOf(distancetosuperstoreEditText.getText()));
+
+
+    TextInputEditText currentcostpergallonEditText = findViewById(R.id.current_cost_per_gallon_answer);
+    double currentcostpergallon = Double.parseDouble(String.valueOf(distancetosuperstoreEditText.getText()));
+
     // Parses user input for "Current Cost of Gas per Gallon" question to a double.
     TextInputEditText gasCostEditText = findViewById(R.id.gas_per_gallon_answer);
     double numGasCost = Double.parseDouble(String.valueOf(gasCostEditText.getText()));
@@ -84,7 +100,33 @@ public void SubmitClick(View view) {
     numSubjectiveFive = numSubjectiveFive > 10 ? 10 : (numSubjectiveFive < 0 ? 0 : numSubjectiveFive);
 
     // Calculates the subjective index score using the previous five values.
-    double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)+ Math.pow(numSubjectiveFive, 3))/4.0;
+    double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)- Math.pow(numSubjectiveFive, 3))/4.0;
+    double PaF=numBudget;
+    double NP=numPeople;
+    double NM=numMeals;
+    double PoM=130;
+    double carMPG=numMPG;
+    double savings=0;
+    double FrGV= numVisitFrequency;
+    double CurG=currentcostpergallon;
+    double SG= CurG-.1;
+    double FrS= FrGV*.75;
 
+
+    if(store.equals("expensive")){
+        savings=.1;
+    } else if (store.equals("average")) {
+        savings=.07;
+    } else{
+        savings=.04;
+    }
+    if (PaF==0){
+        PaF=NP*NM*3;
+    }
+    double SC=.02*PaF*(1 - savings);
+    double justsavings=PaF * 52 * savings;
+    double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
+
+    System.out.println("Your expected value is" + Totalscore + "!");
     }
 }
