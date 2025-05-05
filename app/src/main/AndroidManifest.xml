@@ -34,12 +34,12 @@
             android:label="@string/title_activity_maps">
         </activity> -->
         <activity
-            android:name=".Homescreen"
+            android:name=".MainActivity"
             android:exported="true"
-            android:label="@string/title_activity_homescreen">
+            android:label="@string/title_activity_membership">
         </activity>
         <activity
-            android:name=".MainActivity"
+            android:name=".Homescreen"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
