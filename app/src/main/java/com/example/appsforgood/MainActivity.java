@@ -1,5 +1,6 @@
 package com.example.appsforgood;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -11,8 +12,6 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import com.example.appsforgood.R;
-
-import com.example.appsforgood.databinding.ActivityMainBinding;
 
 import com.google.android.material.textfield.TextInputEditText;
 
@@ -86,5 +85,10 @@ public void SubmitClick(View view) {
     // Calculates the subjective index score using the previous five values.
     double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)+ Math.pow(numSubjectiveFive, 3))/4.0;
 
+    }
+
+    public void HomescreenClick(View view) {
+            Intent intent = new Intent(MainActivity.this, Homescreen.class);
+            startActivity(intent);
     }
 }
