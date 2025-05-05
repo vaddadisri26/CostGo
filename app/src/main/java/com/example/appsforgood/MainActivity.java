@@ -16,6 +16,7 @@ import com.example.appsforgood.R;
 import com.google.android.material.textfield.TextInputEditText;
 
 import java.util.Objects;
+import java.util.logging.Logger;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -52,10 +53,6 @@ public void SubmitClick(View view) {
     //Parses user input for "the projected distance to the superstore" question to a double.
     TextInputEditText distancetosuperstoreEditText = findViewById(R.id.distance_to_superstore_answer);
     double distancetosuperstore = Double.parseDouble(String.valueOf(distancetosuperstoreEditText.getText()));
-
-
-    TextInputEditText currentcostpergallonEditText = findViewById(R.id.current_cost_per_gallon_answer);
-    double currentcostpergallon = Double.parseDouble(String.valueOf(distancetosuperstoreEditText.getText()));
 
     // Parses user input for "Current Cost of Gas per Gallon" question to a double.
     TextInputEditText gasCostEditText = findViewById(R.id.gas_per_gallon_answer);
@@ -107,14 +104,14 @@ public void SubmitClick(View view) {
     double carMPG=numMPG;
     double savings=0;
     double FrGV= numVisitFrequency;
-    double CurG=currentcostpergallon;
+    double CurG=numGasCost;
     double SG= CurG-.1;
     double FrS= FrGV*.75;
 
 
-    if(store.equals("expensive")){
+    if(store.equalsIgnoreCase("expensive")){
         savings=.1;
-    } else if (store.equals("average")) {
+    } else if (store.equalsIgnoreCase("average")) {
         savings=.07;
     } else{
         savings=.04;
@@ -126,7 +123,7 @@ public void SubmitClick(View view) {
     double justsavings=PaF * 52 * savings;
     double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
 
-    System.out.println("Your expected value is" + Totalscore + "!");
+    Log.println(Log.INFO, "Return Message", "Your expected value is " + Totalscore + "!");
     }
 
     public void HomescreenClick(View view) {
