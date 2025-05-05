@@ -2,5 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="light_orange">#FFDD8833</color>
+    <color name="dark_green">#315a39</color>
+    <color name="jade_green">#84a98c</color>
 </resources>

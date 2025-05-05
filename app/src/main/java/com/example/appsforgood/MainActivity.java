@@ -1,5 +1,6 @@
 package com.example.appsforgood;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -11,8 +12,6 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import com.example.appsforgood.R;
-
-import com.example.appsforgood.databinding.ActivityMainBinding;
 
 import com.google.android.material.textfield.TextInputEditText;
 
@@ -128,5 +127,10 @@ public void SubmitClick(View view) {
     double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
 
     System.out.println("Your expected value is" + Totalscore + "!");
+    }
+
+    public void HomescreenClick(View view) {
+            Intent intent = new Intent(MainActivity.this, Homescreen.class);
+            startActivity(intent);
     }
 }
