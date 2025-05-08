@@ -408,12 +408,21 @@
         </com.google.android.material.textfield.TextInputLayout>
 
         <Button
+            android:id="@+id/save_button"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:onClick="SaveClick"
+            android:layout_marginBottom="30dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="@color/jade_green"
+            android:text="@string/save_button_text" />
+
+        <Button
             android:id="@+id/back_button"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:onClick="HomescreenClick"
             android:layout_marginBottom="30dp"
-            android:layout_marginTop="30dp"
             android:backgroundTint="@color/jade_green"
             android:text="@string/back_button_text" />
 

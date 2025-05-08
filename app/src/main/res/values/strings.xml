@@ -23,5 +23,6 @@
     <string name="subjectivequestionfour">On a scale from 0 to 10, 0 being no issues, how significant are any other issues you may experience when buying at a superstore </string>
     <string name="subjectivequestionfive">On a scale from 0 to 10, 0 being no benefits, note if you see any significant benefits in terms of any of the previous categories?</string>
     <string name="back_button_text">Back</string>
+    <string name = "save_button_text">Save</string>
     <string name="blank_text"></string>
 </resources>

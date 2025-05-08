@@ -130,7 +130,7 @@ public class MainActivity extends AppCompatActivity {
         Log.d("testppl", "hi");
     }
 
-public void Save() {
+private void Save() {
 
         Log.d("testppl", "save :)");
 
@@ -181,6 +181,10 @@ public void Save() {
 
     editor.apply();
 
+}
+
+public void SaveClick(View view) {
+        Save();
 }
 
 public void SubmitClick(View view) {
