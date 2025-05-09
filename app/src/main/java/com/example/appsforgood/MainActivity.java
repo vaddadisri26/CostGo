@@ -123,11 +123,12 @@ public void SubmitClick(View view) {
     double justsavings=PaF * 52 * savings;
     double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
 
-    Log.println(Log.INFO, "Return Message", "Your expected value is " + Totalscore + "!");
-    }
+    // Log result
+    Log.i("Return Message", "Your expected value is " + Totalscore + "!");
 
-    public void HomescreenClick(View view) {
-            Intent intent = new Intent(MainActivity.this, Homescreen.class);
-            startActivity(intent);
+// Start ResultActivity and pass the score
+    Intent intent = new Intent(MainActivity.this, ResultActivity.class);
+    intent.putExtra("TOTAL_SCORE", Totalscore);
+    startActivity(intent);
     }
 }
