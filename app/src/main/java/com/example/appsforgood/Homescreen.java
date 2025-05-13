@@ -29,4 +29,10 @@ public class Homescreen extends AppCompatActivity {
         startActivity(intent);
     }
 
+    public void CostCoClick(View view) {
+        Intent intent = new Intent(Homescreen.this, costcoWebView.class);
+        startActivity(intent);
+    }
+
+
 }

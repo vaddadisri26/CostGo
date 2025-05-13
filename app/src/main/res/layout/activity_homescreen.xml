@@ -29,6 +29,7 @@
         android:layout_marginBottom="270dp"
         android:backgroundTint="@color/jade_green"
         android:text="@string/homescreen_button_one"
+        android:onClick="CostCoClick"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
