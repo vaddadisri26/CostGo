@@ -60,6 +60,7 @@ public class MainActivity extends AppCompatActivity {
 
         prefs = getSharedPreferences("Preferences", Context.MODE_PRIVATE);
 
+        // Initializes EditTexts with XML ids.
         peopleEditText = findViewById(R.id.num_people_answer);
         budgetEditText = findViewById(R.id.current_food_budget_answer);
         storeEditText = findViewById(R.id.store_price_range_answer);
@@ -75,11 +76,9 @@ public class MainActivity extends AppCompatActivity {
         subjectiveFourText = findViewById(R.id.subjective_4_answer);
         subjectiveFiveText = findViewById(R.id.subjective_5_answer);
 
-        Log.println(Log.INFO, "test", prefs.getString(People, "0"));
-
+        // The code below sets the editable text String values to whatever was previously entered and saved by the user (or a default value of 0/Average if nothing was previously saved).
         if (prefs.contains(People)) {
             peopleEditText.setText(prefs.getString(People, "0"));
-            Log.d("testppl", prefs.getString(People, "0"));
         }
         if (prefs.contains(Budget)) {
             budgetEditText.setText(prefs.getString(Budget, "0"));
@@ -128,14 +127,13 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
+// Saves user input values by adding them to a SharedPreferences Editor and doing editor.apply()
+// Now, when a user exits the app or clicks on back/submit, the app will automatically save user input and re-populate the editable text with the user's previous answers on re-entering this view.
 private void Save() {
-
-        Log.d("testppl", "save :)");
 
     SharedPreferences.Editor editor = prefs.edit();
 
     String numPeople = String.valueOf(peopleEditText.getText());
-    Log.d("testppl", numPeople);
     editor.putString(People, numPeople);
 
     String numBudget = String.valueOf(budgetEditText.getText());
@@ -185,6 +183,11 @@ public void SaveClick(View view) {
         Save();
 }
 
+/*
+Firstly, the model saves all the user input data using SharedPreferences.
+Secondly, this method parses user input to double/Strings which are then converted to numerical values that are used for the model.
+The model is explained below.
+ */
 public void SubmitClick(View view) {
 
     Save();
@@ -250,6 +253,7 @@ public void SubmitClick(View view) {
     double FrS= FrGV*.75;
 
 
+    // Uses user input data regarding cost of store to calculate percentage savings.
     if(store.equalsIgnoreCase("expensive")){
         savings=.1;
     } else if (store.equalsIgnoreCase("average")) {
@@ -260,6 +264,8 @@ public void SubmitClick(View view) {
     if (PaF==0){
         PaF=NP*NM*3;
     }
+
+    // Calculates total score, which is then passed to the user in ResultActivity, alongside a blurb that provides a recommendation for the user.
     double SC=.02*PaF*(1 - savings);
     double justsavings=PaF * 52 * savings;
     double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
@@ -273,11 +279,11 @@ public void SubmitClick(View view) {
     startActivity(intent);
     }
 
+    // Switches to the homescreen, saves the user input first.
     public void HomescreenClick(View view) {
         Save();
         Intent intent = new Intent(MainActivity.this, Homescreen.class);
         startActivity(intent);
-
-}
+    }
 
 }

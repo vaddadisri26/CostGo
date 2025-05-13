@@ -47,7 +47,7 @@ public class costcoWebView extends AppCompatActivity {
             requestPermissions(new String[]{Manifest.permission.ACCESS_FINE_LOCATION}, LOCATION_PERMISSION_REQUEST);
         }
 
-        costcoWebView.loadUrl("https://www.massacademy.org/");
+        costcoWebView.loadUrl("https://www.costco.com/warehouse-locations");
     }
 
     @Override

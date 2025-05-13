@@ -24,11 +24,19 @@ public class Homescreen extends AppCompatActivity {
         });
     }
 
+    // Switches view to the Membership screen (user input screen)
     public void MembershipClick(View view) {
         Intent intent = new Intent(Homescreen.this, MainActivity.class);
         startActivity(intent);
     }
 
+    // Switches view to the Result screen (screen where the user gets provided their score and the recommendation blurb).
+    public void ResultClick(View view) {
+        Intent intent = new Intent(Homescreen.this, ResultActivity.class);
+        startActivity(intent);
+    }
+
+    // Switches view to the CostcoWebView, however this page currently has some bugs that are being fixed.
     public void CostCoClick(View view) {
         Intent intent = new Intent(Homescreen.this, costcoWebView.class);
         startActivity(intent);

@@ -52,7 +52,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 
-    <!-- Button 7 STILL LINKS TO SAME AS BUTTON 6 -->
     <Button
         android:id="@+id/button7"
         android:layout_width="300dp"
@@ -66,7 +65,7 @@
         android:paddingRight="10dp"
         android:backgroundTint="@color/jade_green"
         android:text="@string/homescreen_button_three"
-        android:onClick="MembershipClick"
+        android:onClick="ResultClick"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
