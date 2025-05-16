@@ -17,7 +17,7 @@ public class ResultActivity extends AppCompatActivity {
 
         // Display the score
         TextView scoreTextView = findViewById(R.id.total_score_text);
-        scoreTextView.setText("Your expected value is " + -totalScore + "!");
+        scoreTextView.setText("Your expected value is " + -totalScore + ".");
 
         // Editable text box for user feedback or notes
         EditText notesEditText = findViewById(R.id.notes_edit_text);

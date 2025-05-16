@@ -266,9 +266,9 @@ public void SubmitClick(View view) {
     }
 
     // Calculates total score, which is then passed to the user in ResultActivity, alongside a blurb that provides a recommendation for the user.
-    double SC=.02*PaF*(1 - savings);
+    double SC=.02*PaF*(1 - savings)*52;
     double justsavings=PaF * 52 * savings;
-    double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
+    double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - justsavings + subjective/3;
 
     // Log result
     Log.i("Return Message", "Your expected value is " + Totalscore + "!");
