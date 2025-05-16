@@ -119,9 +119,9 @@ public void SubmitClick(View view) {
     if (PaF==0){
         PaF=NP*NM*3;
     }
-    double SC=.02*PaF*(1 - savings);
+    double SC=52*.02*PaF*(1 - savings);
     double justsavings=PaF * 52 * savings;
-    double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - savings + subjective/3;
+    double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - justsavings + subjective/3;
 
     // Log result
     Log.i("Return Message", "Your expected value is " + Totalscore + "!");
