@@ -51,6 +51,7 @@ public class MainActivity extends AppCompatActivity {
     public static final String SubjectiveFour = "subjective_four";
     TextInputEditText subjectiveFiveText;
     public static final String SubjectiveFive = "subjective_five";
+    public static double Totalscore = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -240,12 +241,12 @@ public void SubmitClick(View view) {
     numSubjectiveFive = numSubjectiveFive > 10 ? 10 : (numSubjectiveFive < 0 ? 0 : numSubjectiveFive);
 
     // Calculates the subjective index score using the previous five values.
-    double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)- Math.pow(numSubjectiveFive, 3))/4.0;
+    double subjective = (Math.pow(numSubjectiveOne, 3) + Math.pow(numSubjectiveTwo, 3) + Math.pow(numSubjectiveThree, 3) + Math.pow(numSubjectiveFour, 3)- Math.pow(numSubjectiveFive, 3))/5.0;
     double PaF=numBudget;
     double NP=numPeople;
     double NM=numMeals;
     double PoM=130;
-    double carMPG=numMPG;
+    double carMPG = numMPG == 0 ? 25 : numMPG;
     double savings=0;
     double FrGV= numVisitFrequency;
     double CurG=numGasCost;
@@ -262,21 +263,24 @@ public void SubmitClick(View view) {
         savings=.04;
     }
     if (PaF==0){
-        PaF=NP*NM*3;
+        PaF=NP*NM*6*7;
     }
 
     // Calculates total score, which is then passed to the user in ResultActivity, alongside a blurb that provides a recommendation for the user.
     double SC=.02*PaF*(1 - savings)*52;
     double justsavings=PaF * 52 * savings;
-    double Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - justsavings + subjective/3;
+    Totalscore=PoM+(2*distancetosuperstore/carMPG*SG*FrS)-(2*distancecurrent/carMPG*CurG*FrGV) - SC - justsavings + subjective;
 
     // Log result
     Log.i("Return Message", "Your expected value is " + Totalscore + "!");
 
 // Start ResultActivity and pass the score
     Intent intent = new Intent(MainActivity.this, ResultActivity.class);
-    intent.putExtra("TOTAL_SCORE", Totalscore);
     startActivity(intent);
+    }
+
+    public static double getTotalscore() {
+        return Totalscore;
     }
 
     // Switches to the homescreen, saves the user input first.

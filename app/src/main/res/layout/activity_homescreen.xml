@@ -17,7 +17,7 @@
         app:layout_constraintTop_toTopOf="parent"
         tools:ignore="ContentDescription" />
     <Button
-        android:id="@+id/submit_button"
+        android:id="@+id/costco_location_button"
         android:layout_width="300dp"
         android:layout_height="100dp"
         android:fontFamily="sans-serif-medium"
